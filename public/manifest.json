@@ -1,0 +1,16 @@
+{
+  "name": "Super Puzzle Block",
+  "short_name": "PuzzleBlock",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#27F59C",
+  "theme_color": "#27F59C",
+  "icons": [
+    {
+      "src": "/icono.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
